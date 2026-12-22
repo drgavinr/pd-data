@@ -94,5 +94,6 @@ TNA catalogue references are facts and are not a substantial part of the catalog
 
 References to Youngs are facts and are not a substantial part of his compilation.
 
-Gavin Robinson created catalogue descriptions, data structures and documentation. All rights waived under CC0.
+If Gavin Robinson holds copyright or database right in data structures or the dataset as a whole, all such rights are waived under CC0. Database right does not apply outside the UK.
 
+Catalogue descriptions and documentation do not have copyright because they do not meet the criteria for original work currently used in the UK and EU.
