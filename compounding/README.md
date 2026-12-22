@@ -68,4 +68,5 @@ Errata from volume 5 have been applied as far as they affect this data, except t
 
 - The original text is out of copyright because it was published under Crown Copyright more than 50 years ago.
 - There is no new copyright in the transcript because it is an unoriginal copy of an existing work.
-- Gavin Robinson created the data structures and documentation. Any rights in these are waived under CC0.
+- If Gavin Robinson holds any copyright or database right in the data structures or the dataset as a whole, all such rights are waived under CC0.
+-  This documentation does not have copyright because it does not meet the criteria for original work currently used in the UK and EU.
