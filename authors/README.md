@@ -21,5 +21,6 @@ See [delimited text documentation](https://github.com/drgavinr/cc-by-data/blob/m
 
 ## Rights statement
 
-- Keys, descriptions, data structure and documentation created by Gavin Robinson. All rights waived under CC0.
+- If Gavin Robinson holds any copyright or database right in the data structures or dataset as a whole, all such rights are waived under CC0. Database right does not apply outside the UK.
 - Wikidata IDs from Wikidata. CC0.
+- Keys, descriptions, and documentation do not have copyright because they do not meet the criteria for original work currently used in the UK and EU.
